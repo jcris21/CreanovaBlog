@@ -1,0 +1,42 @@
+{{ define "main" }}
+<article class="post">
+  <header class="post-header">
+    <h1>{{ .Title }}</h1>
+    <p class="post-meta">
+      Publicado el {{ .Date.Format "2 January 2006" }}
+      · Por {{ site.Params.author }}
+      {{ if .Params.readingTime }} · {{ .Params.readingTime }}{{ end }}
+    </p>
+  </header>
+
+  {{ with .Params.summary }}
+  <div class="tldr-box">
+    <strong>Resumen rápido:</strong> {{ . }}
+  </div>
+  {{ end }}
+
+  <div class="post-content">
+    {{ .Content }}
+  </div>
+
+  {{ if .Params.faq }}
+  <section class="faq">
+    <h2>Preguntas frecuentes</h2>
+    {{ range .Params.faq }}
+    <div class="faq-item">
+      <h3>{{ .question }}</h3>
+      <p>{{ .answer }}</p>
+    </div>
+    {{ end }}
+  </section>
+  {{ end }}
+
+  {{ with .Params.tags }}
+  <p class="tags">Etiquetas:
+    {{ range . }}<a href="{{ "/tags/" | relLangURL }}{{ . | urlize }}">#{{ . }}</a> {{ end }}
+  </p>
+  {{ end }}
+
+  <p><a href="/">&larr; Volver al blog</a></p>
+</article>
+{{ end }}

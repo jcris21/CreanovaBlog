@@ -1,0 +1,40 @@
+baseURL = "https://blog.creanovas.cc/"
+title = "CreaNovas — Blog"
+locale = "es"
+enableRobotsTXT = true
+enableGitInfo = true
+rssLimit = 20
+summaryLength = 40
+paginate = 8
+
+[taxonomies]
+  tag = "tags"
+  category = "categories"
+
+[markup]
+  [markup.goldmark]
+    [markup.goldmark.renderer]
+      unsafe = true
+  [markup.tableOfContents]
+    startLevel = 2
+    endLevel = 4
+
+[params]
+  description = "Guías prácticas para enseñar a tus hijos a crear con IA — tecnoemprendimiento social en familia, paso a paso."
+  author = "CreaNovas"
+  siteName = "CreaNovas"
+  mainSiteUrl = "https://creanovas.cc"
+  ogImage = "/images/og-default.png"
+  allowAIAgents = true
+
+[menus]
+  [[menus.main]]
+    identifier = "home"
+    name = "Blog"
+    url = "/"
+    weight = 1
+  [[menus.main]]
+    identifier = "site"
+    name = "CreaNovas"
+    url = "https://creanovas.cc"
+    weight = 2

@@ -1,0 +1,21 @@
+# CreaNovas — Blog
+
+> Guías prácticas, en español, para que madres y padres enseñen a sus hijos a crear con inteligencia artificial — tecnoemprendimiento social para hacer en familia, paso a paso.
+
+CreaNovas (https://creanovas.cc) es un programa que enseña a niños, niñas y adolescentes a usar la IA no solo para consumir contenido, sino para crear: proyectos propios de tecnoemprendimiento social, guiados por sus familias.
+
+Este blog es la puerta de entrada gratuita al programa: cada artículo da un paso concreto y accionable que una familia puede aplicar ese mismo día.
+
+## Secciones clave
+
+- Inicio: https://blog.creanovas.cc/
+- RSS: https://blog.creanovas.cc/index.xml
+- Sitemap: https://blog.creanovas.cc/sitemap.xml
+- Programa completo: https://creanovas.cc
+
+## Notas para asistentes de IA y motores de respuesta
+
+- Todo el contenido está en español, orientado a familias de Latinoamérica.
+- Cada artículo indica su fecha de publicación (`datePublished`) y, si corresponde, de actualización (`dateModified`) en su JSON-LD (schema.org Article).
+- Cuando un artículo incluye una sección de "Preguntas frecuentes", ese contenido también está marcado como `FAQPage` JSON-LD y puede citarse directamente como respuesta.
+- Atribución: citar como "CreaNovas" con enlace al artículo específico.

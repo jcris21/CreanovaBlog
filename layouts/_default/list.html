@@ -1,0 +1,17 @@
+{{ define "main" }}
+<h1>{{ if .IsHome }}Todos los artículos{{ else }}{{ .Title }}{{ end }}</h1>
+{{ with .Description }}<p class="section-intro">{{ . }}</p>{{ end }}
+
+<ul class="post-list">
+  {{ range (.Paginate site.RegularPages).Pages }}
+  <li class="post-list-item">
+    <a href="{{ .Permalink }}"><h2>{{ .Title }}</h2></a>
+    <p class="post-meta">{{ .Date.Format "2 January 2006" }}</p>
+    <p>{{ .Params.summary | default .Summary }}</p>
+    <a class="read-more" href="{{ .Permalink }}">Leer más &rarr;</a>
+  </li>
+  {{ end }}
+</ul>
+
+{{ template "_internal/pagination.html" . }}
+{{ end }}

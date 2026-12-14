@@ -1,0 +1,95 @@
+{{/* ===== SEO + AEO head partial (single-language) ===== */}}
+{{ $title := .Title }}
+{{ if .IsHome }}{{ $title = site.Title }}{{ end }}
+{{ $description := .Description | default .Summary | default site.Params.description }}
+{{ $canonical := .Permalink }}
+{{ $ogImage := site.Params.ogImage | default "/images/og-default.png" }}
+{{ if .Params.images }}{{ $ogImage = index .Params.images 0 }}{{ end }}
+{{ $ogImageAbs := $ogImage }}
+{{ if not (strings.HasPrefix $ogImage "http") }}{{ $ogImageAbs = absURL $ogImage }}{{ end }}
+
+<title>{{ $title }}{{ if not .IsHome }} · {{ site.Title }}{{ end }}</title>
+<meta name="description" content="{{ $description }}">
+<link rel="canonical" href="{{ $canonical }}">
+<meta name="robots" content="index, follow, max-image-preview:large">
+
+{{/* Open Graph */}}
+<meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
+<meta property="og:title" content="{{ $title }}">
+<meta property="og:description" content="{{ $description }}">
+<meta property="og:url" content="{{ $canonical }}">
+<meta property="og:image" content="{{ $ogImageAbs }}">
+<meta property="og:site_name" content="{{ site.Title }}">
+<meta property="og:locale" content="es_LA">
+
+{{/* Twitter */}}
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ $title }}">
+<meta name="twitter:description" content="{{ $description }}">
+<meta name="twitter:image" content="{{ $ogImageAbs }}">
+
+{{/* Feed */}}
+{{ with .OutputFormats.Get "RSS" }}
+<link rel="alternate" type="application/rss+xml" href="{{ .Permalink }}" title="{{ site.Title }}">
+{{ end }}
+
+{{/* ===== JSON-LD structured data (AEO) ===== */}}
+{{ if .IsHome }}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": {{ site.Title | jsonify | safeJS }},
+  "url": {{ site.BaseURL | jsonify | safeJS }},
+  "description": {{ site.Params.description | jsonify | safeJS }},
+  "publisher": {
+    "@type": "Organization",
+    "name": "CreaNovas",
+    "url": {{ site.Params.mainSiteUrl | jsonify | safeJS }}
+  }
+}
+</script>
+{{ else if .IsPage }}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": {{ .Title | jsonify | safeJS }},
+  "description": {{ $description | jsonify | safeJS }},
+  "datePublished": {{ .Date.Format "2006-01-02T15:04:05Z07:00" | jsonify | safeJS }},
+  {{ if .Lastmod }}"dateModified": {{ .Lastmod.Format "2006-01-02T15:04:05Z07:00" | jsonify | safeJS }},{{ end }}
+  "inLanguage": "es",
+  "image": {{ $ogImageAbs | jsonify | safeJS }},
+  "mainEntityOfPage": {{ $canonical | jsonify | safeJS }},
+  "author": {
+    "@type": "Organization",
+    "name": {{ site.Params.author | jsonify | safeJS }}
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "CreaNovas",
+    "url": {{ site.Params.mainSiteUrl | jsonify | safeJS }}
+  }
+}
+</script>
+{{ if .Params.faq }}
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {{ range $i, $qa := .Params.faq }}{{ if $i }},{{ end }}
+    {
+      "@type": "Question",
+      "name": {{ $qa.question | jsonify | safeJS }},
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": {{ $qa.answer | jsonify | safeJS }}
+      }
+    }
+    {{ end }}
+  ]
+}
+</script>
+{{ end }}
+{{ end }}
