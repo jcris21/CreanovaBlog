@@ -9,7 +9,7 @@ categories: ["Guías para padres"]
 images: ["/images/og-default.png"]
 faq:
   - question: "¿A qué edad puede un niño empezar con tecnoemprendimiento e IA?"
-    answer: "Desde los 8-9 años pueden empezar con proyectos guiados y simples (una idea, un prototipo con herramientas de IA conversacional). Entre los 11 y 15 años pueden asumir más autonomía en la parte técnica, siempre con acompañamiento de un adulto en las decisiones y en el uso seguro de las herramientas."
+    answer: "Desde los 10 años pueden empezar con proyectos guiados y simples (una idea, un prototipo con herramientas de IA conversacional). Entre los 13 y 17 años pueden asumir más autonomía en la parte técnica, siempre con acompañamiento de un adulto en las decisiones y en el uso seguro de las herramientas."
   - question: "¿Necesito saber programar para acompañar a mi hijo?"
     answer: "No. El rol de la familia es guiar el proceso de pensar un problema, probar una idea y aprender de los resultados, no escribir código. Las herramientas de IA actuales permiten crear prototipos funcionales con instrucciones en lenguaje natural."
   - question: "¿Qué diferencia hay entre 'tecnoemprendimiento' y simplemente 'enseñar a usar apps de IA'?"
