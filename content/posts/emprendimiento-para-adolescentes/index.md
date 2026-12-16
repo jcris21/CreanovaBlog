@@ -32,7 +32,7 @@ Para acompañar a tu hijo o hija en su primer proyecto: haz preguntas, consigue 
 
 Cuando escuchas "emprendimiento adolescente", quizás imaginas a un chico vendiendo stickers en Instagram o dando tutorías pagas. Esas actividades tienen su lugar, pero se quedan cortas frente a lo que emprender puede desarrollar en profundidad.
 
-Emprender, en sentido más amplio, significa identificar un problema que le afecta a alguien, diseñar una solución viable y ejecutarla con los recursos disponibles. Para entender qué activa ese proceso en la práctica, imagina este escenario (ejemplo ilustrativo, no es un caso real): un equipo de tres adolescentes —digamos de 14 y 15 años— quería mejorar la separación de residuos en su colegio. Propusieron una app de recordatorios, hicieron encuestas y diseñaron una pantalla en papel que mostraron a sus compañeros. La primera versión fracasó: los celulares estaban prohibidos en clase y nadie la usó. Volvieron al problema y propusieron señalética visual en los pasillos. Al final no lanzaron una app, pero aprendieron a escuchar antes de construir, a iterar cuando algo falla y a presentar sus ideas ante adultos que no eran su familia.
+Emprender, en sentido más amplio, significa identificar un problema que le afecta a alguien, diseñar una solución viable y ejecutarla con los recursos disponibles. Un ejemplo real de ese proceso es [TechSparks](https://techsparks-g00o8d3.gamma.site/), un equipo de CreaNovas formado por tres niñas de 11 y 12 años que representó a Perú como finalista global de Technovation Girls 2025. Su punto de partida fue una preocupación concreta: cómo saber si los alimentos que compra una familia pueden estar contaminados con pesticidas. Investigaron el problema, entrevistaron a su comunidad, probaron versiones iniciales y, con apoyo de mentores, construyeron una aplicación móvil que lee etiquetas, un asistente con IA que revisa listas de compra y un mapa de mercados. Lo valioso no fue solo la app, sino el recorrido: observar un problema, escuchar, probar, corregir y presentar la solución.
 
 El tecnoemprendimiento social —usar tecnología e inteligencia artificial para resolver problemas reales en comunidades cercanas— amplifica este aprendizaje porque combina propósito con acción concreta. No se trata de hacer dinero rápido sino de crear algo que importe.
 
@@ -48,7 +48,7 @@ Proyectos viables en este tramo:
 - Una propuesta para mejorar algo en su colegio o vecindario (un mapa de puntos de reciclaje, una campaña para reducir el desperdicio de agua en recreos).
 - Un producto creativo simple: una guía ilustrada sobre un tema que les apasione.
 - Un experimento de "solución imaginaria" donde diseñan una propuesta sin necesidad de ejecutarla al 100%.
-- Competencias como [Technovation Girls](https://www.technovation.org) (para niñas), que ya admiten esta edad en su categoría Beginners. Esa categoría no exige elaborar un modelo de negocio ni un plan de adopción de usuarios: el foco está en identificar un problema y proponer una solución, que es justo lo que corresponde a este tramo.
+- Competencias como [Technovation Girls](https://technovationchallenge.org/technovation-curriculum/) (para niñas): su división Beginner es para 8 a 12 años y su currículo cubre ideación, programación, IA y presentación del proyecto. No exige elaborar un modelo de negocio ni un plan de adopción de usuarios; el foco está en identificar un problema y proponer una solución, que es justo lo que corresponde a este tramo.
 
 Lo que necesitas como padre o madre: muchas preguntas abiertas ("¿qué problema te importa resolver?"), poca dirección y muchísima paciencia con las ideas dispersas.
 
@@ -59,7 +59,7 @@ En este tramo la madurez cognitiva permite sostener proyectos más largos y estr
 Proyectos viables:
 - Una app o sitio web sencillo que resuelve un problema local, aunque sea sin código, usando herramientas visuales e IA.
 - Un proyecto de impacto social con una comunidad pequeña: un taller, una campaña digital, una propuesta para el municipio.
-- Participación en programas y certámenes como Technovation Girls —en cuya edición 2025 un equipo de CreaNovas, representando a Perú, llegó a la Final Global—, donde además de construir una solución tecnológica los equipos elaboran un modelo de negocio y un plan de adopción de usuarios.
+- Participación en la división Junior de [Technovation Girls](https://technovationchallenge.org/technovation-curriculum/) (13 a 15 años, para niñas), cuyo currículo añade emprendimiento: además de construir una solución tecnológica, los equipos elaboran un modelo de negocio y un plan de adopción de usuarios.
 
 Si buscas un programa diseñado exactamente para esta etapa, [CreaNovas](https://creanovas.cc?utm_source=blog&utm_medium=seo&utm_campaign=emprendimiento-para-adolescentes) enseña a niños y adolescentes de 10 a 17 años a usar la IA para crear proyectos propios de tecnoemprendimiento social, guiados por sus familias. Hoy está disponible el Tópico 0.
 
@@ -71,7 +71,7 @@ A esta edad tu adolescente puede gestionar un proyecto con alta autonomía, inte
 
 Proyectos viables:
 - Un emprendimiento con primeros usuarios reales, aunque sean cinco personas.
-- Un proyecto que aspire a un concurso nacional o internacional, con modelo de negocio y plan para conseguir a sus primeros usuarios.
+- Un proyecto que aspire a un concurso nacional o internacional, con modelo de negocio y plan para conseguir a sus primeros usuarios, como en la división Senior de Technovation Girls (16 a 18 años).
 - Una propuesta formal de solución a un problema de su comunidad, con sustento de observación directa y un plan de acción claro.
 
 Lo que necesitas: retirarte más del proceso y hacer preguntas que los ayuden a pensar, no respuestas que resuelvan el problema por ellos.
@@ -171,7 +171,7 @@ Si llegaste hasta aquí y quieres empezar, no necesitas un plan perfecto ni una 
 
 1. **Preguntarle a tu hijo o hija**: "¿Qué es algo que ves todos los días y piensas que podría funcionar mejor?" No busques una respuesta inmediata. Deja que la pregunta quede abierta durante unos días.
 2. **Observar juntos**: paseen por el barrio, el colegio o el mercado y busquen problemas pequeños que nadie resuelve bien todavía.
-3. **Ver un ejemplo real**: revisa los proyectos públicos y galerías de iniciativas juveniles que publica [Technovation Girls](https://www.technovation.org) en su sitio oficial para entender cómo otros jóvenes abordan problemas reales.
+3. **Ver un ejemplo real**: revisa el recorrido de [TechSparks](https://techsparks-g00o8d3.gamma.site/), del problema a la aplicación, y los proyectos que publica [Technovation Girls](https://www.technovation.org) en su sitio oficial para entender cómo otros jóvenes abordan problemas reales.
 4. **Elegir un tiempo semanal**: no más de una o dos horas a la semana al inicio. La consistencia importa más que la intensidad.
 5. **Explorar más recursos**: puedes encontrar más materiales sobre este enfoque en nuestra sección de [artículos para familias](/posts/).
 
