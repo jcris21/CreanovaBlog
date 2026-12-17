@@ -13,7 +13,7 @@ categories:
 - Guías para padres
 images:
 - /posts/emprendimiento-para-adolescentes/cover.webp
-cover_alt: Un adolescente diseña un proyecto en su portátil, con la pantalla iluminada en amarillo
+cover_alt: "Un adulto y un adolescente arman juntos un circuito electrónico bajo una chispa de luz amarilla"
 faq:
 - question: ¿A qué edad puede empezar un adolescente a emprender?
   answer: Desde los 10 años, con proyectos adaptados a cada etapa. A esa edad, el objetivo no es lanzar un negocio sino desarrollar la capacidad de observar problemas y proponer soluciones. Los proyectos se vuelven más complejos y autónomos entre los 13 y los 17 años.

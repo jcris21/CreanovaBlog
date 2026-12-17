@@ -7,7 +7,7 @@ summary: "Tu hijo o hija ya sabe usar la tecnología. El siguiente paso es ense�
 tags: ["Tecnoemprendimiento", "IA para niños", "Familia"]
 categories: ["Guías para padres"]
 images: ["/posts/tecnoemprendimiento-infantil-con-ia/cover.webp"]
-cover_alt: "Un adulto y un adolescente arman juntos un circuito electrónico bajo una chispa de luz amarilla"
+cover_alt: Un adolescente diseña un proyecto en su portátil, con la pantalla iluminada en amarillo
 faq:
   - question: "¿A qué edad puede un niño empezar con tecnoemprendimiento e IA?"
     answer: "Desde los 10 años pueden empezar con proyectos guiados y simples (una idea, un prototipo con herramientas de IA conversacional). Entre los 13 y 17 años pueden asumir más autonomía en la parte técnica, siempre con acompañamiento de un adulto en las decisiones y en el uso seguro de las herramientas."
