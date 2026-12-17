@@ -3,12 +3,24 @@
 {{ with .Description }}<p class="section-intro">{{ . }}</p>{{ end }}
 
 <ul class="post-list">
-  {{ range (.Paginate site.RegularPages).Pages }}
+  {{ range $i, $p := (.Paginate site.RegularPages).Pages }}
   <li class="post-list-item">
-    <a href="{{ .Permalink }}"><h2>{{ .Title }}</h2></a>
-    <p class="post-meta">{{ .Date.Format "2 January 2006" }}</p>
-    <p>{{ .Params.summary | default .Summary }}</p>
-    <a class="read-more" href="{{ .Permalink }}">Leer más &rarr;</a>
+    {{- /* Miniatura: Hugo la genera desde cover.* del post (480 px de ancho, 2x de los 240 px mostrados).
+           Sin portada propia usa la imagen social por defecto. alt vacío: el título ya es el enlace. */ -}}
+    {{ $src := "/images/og-default.png" }}{{ $w := 1200 }}{{ $h := 630 }}
+    {{ with $p.Resources.GetMatch "cover.*" }}
+      {{ $thumb := .Resize "480x webp q80" }}
+      {{ $src = $thumb.RelPermalink }}{{ $w = $thumb.Width }}{{ $h = $thumb.Height }}
+    {{ end }}
+    <a class="post-thumb" href="{{ $p.Permalink }}" tabindex="-1" aria-hidden="true">
+      <img src="{{ $src }}" alt="" width="{{ $w }}" height="{{ $h }}"{{ if eq $i 0 }} fetchpriority="high"{{ else }} loading="lazy"{{ end }} decoding="async">
+    </a>
+    <div class="post-list-body">
+      <a href="{{ $p.Permalink }}"><h2>{{ $p.Title }}</h2></a>
+      <p class="post-meta">{{ $p.Date.Format "2 January 2006" }}</p>
+      <p>{{ $p.Params.summary | default $p.Summary }}</p>
+      <a class="read-more" href="{{ $p.Permalink }}">Leer más &rarr;</a>
+    </div>
   </li>
   {{ end }}
 </ul>
