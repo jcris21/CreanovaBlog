@@ -9,6 +9,12 @@
     </p>
   </header>
 
+  {{ with .Resources.GetMatch "cover.*" }}
+  <figure class="post-cover">
+    <img src="{{ .RelPermalink }}" alt="{{ $.Params.cover_alt }}" width="{{ .Width }}" height="{{ .Height }}" fetchpriority="high" decoding="async">
+  </figure>
+  {{ end }}
+
   {{ with .Params.summary }}
   <div class="tldr-box">
     <strong>Resumen rápido:</strong> {{ . }}

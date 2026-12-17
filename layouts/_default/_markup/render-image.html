@@ -1,0 +1,13 @@
+{{- /* Imágenes del Markdown: si es un recurso del post (page bundle) usa sus dimensiones reales (evita CLS) y carga diferida. */ -}}
+{{- $alt := .PlainText | htmlEscape -}}
+{{- $res := "" -}}
+{{- if not (urls.Parse .Destination).IsAbs -}}
+  {{- $res = .PageInner.Resources.Get .Destination -}}
+{{- end -}}
+{{- if .Title }}<figure class="post-figure">{{ end -}}
+{{- with $res -}}
+<img src="{{ .RelPermalink }}" alt="{{ $alt }}" width="{{ .Width }}" height="{{ .Height }}"{{ if gt .Height .Width }} class="portrait"{{ end }} loading="lazy" decoding="async">
+{{- else -}}
+<img src="{{ .Destination | safeURL }}" alt="{{ $alt }}" loading="lazy" decoding="async">
+{{- end -}}
+{{- with .Title }}<figcaption>{{ . }}</figcaption></figure>{{ end -}}
