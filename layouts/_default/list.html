@@ -5,11 +5,11 @@
 <ul class="post-list">
   {{ range $i, $p := (.Paginate site.RegularPages).Pages }}
   <li class="post-list-item">
-    {{- /* Miniatura: Hugo la genera desde cover.* del post (480 px de ancho, 2x de los 240 px mostrados).
+    {{- /* Miniatura: Hugo la genera desde cover.* del post (960 px de ancho, 2x de los 480 px mostrados arriba de la tarjeta).
            Sin portada propia usa la imagen social por defecto. alt vacío: el título ya es el enlace. */ -}}
     {{ $src := "/images/og-default.png" }}{{ $w := 1200 }}{{ $h := 630 }}
     {{ with $p.Resources.GetMatch "cover.*" }}
-      {{ $thumb := .Resize "480x webp q80" }}
+      {{ $thumb := .Resize "960x webp q80" }}
       {{ $src = $thumb.RelPermalink }}{{ $w = $thumb.Width }}{{ $h = $thumb.Height }}
     {{ end }}
     <a class="post-thumb" href="{{ $p.Permalink }}" tabindex="-1" aria-hidden="true">

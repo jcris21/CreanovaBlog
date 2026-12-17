@@ -71,9 +71,8 @@ h2 { color: var(--cn-purple); margin-top: 2rem; }
   margin-bottom: 1.25rem;
   box-shadow: 0 2px 10px rgba(21, 15, 46, 0.06);
 }
-.post-list-item { display: grid; grid-template-columns: 240px 1fr; gap: 1.25rem; align-items: start; }
-.post-thumb img { display: block; width: 100%; height: auto; border-radius: 10px; }   /* miniatura 480x252 mostrada a 240 px */
-@media (max-width: 600px) { .post-list-item { grid-template-columns: 1fr; } }
+.post-thumb { display: block; margin-bottom: 1rem; }
+.post-thumb img { display: block; width: 100%; max-width: 480px; height: auto; border-radius: 10px; }   /* arriba de la tarjeta; miniatura 960x504 mostrada a 480 px */
 .post-list-item a { text-decoration: none; }
 .post-list-item h2 { margin: 0 0 0.35rem; font-size: 1.3rem; }
 .post-meta { color: var(--cn-purple-soft); font-size: 0.9rem; margin: 0 0 0.5rem; }
