@@ -6,7 +6,8 @@ description: "Cómo enseñar a tus hijos a crear con inteligencia artificial en 
 summary: "Tu hijo o hija ya sabe usar la tecnología. El siguiente paso es enseñarle a crear con IA: un proyecto propio de tecnoemprendimiento social, guiado en familia, en 4 pasos simples que no requieren saber programar."
 tags: ["Tecnoemprendimiento", "IA para niños", "Familia"]
 categories: ["Guías para padres"]
-images: ["/images/og-default.png"]
+images: ["/posts/tecnoemprendimiento-infantil-con-ia/cover.webp"]
+cover_alt: "Un adulto y un adolescente arman juntos un circuito electrónico bajo una chispa de luz amarilla"
 faq:
   - question: "¿A qué edad puede un niño empezar con tecnoemprendimiento e IA?"
     answer: "Desde los 10 años pueden empezar con proyectos guiados y simples (una idea, un prototipo con herramientas de IA conversacional). Entre los 13 y 17 años pueden asumir más autonomía en la parte técnica, siempre con acompañamiento de un adulto en las decisiones y en el uso seguro de las herramientas."
