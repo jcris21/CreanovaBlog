@@ -89,8 +89,11 @@ h2 { color: var(--cn-purple); margin-top: 2rem; }
   margin: 1.5rem 0;
 }
 .post-cover { margin: 1rem 0 1.5rem; }
-.post-cover img, .post-content img { display: block; width: 100%; height: auto; border-radius: 12px; }
-.post-content img.portrait { max-width: 380px; margin-left: auto; margin-right: auto; }
+/* Medidas estándar de imagen (deben coincidir con images.presets del agente: display_max_px) */
+.post-cover img, .post-content img { display: block; width: 100%; height: auto; border-radius: 12px; margin-left: auto; margin-right: auto; }
+.post-cover img { max-width: 640px; }              /* cover:    1200x630 almacenado */
+.post-content img { max-width: 520px; }            /* inline:    780x520 almacenado */
+.post-content img.portrait { max-width: 300px; }   /* portrait:  600x800 almacenado */
 .post-figure { margin: 1.5rem 0; }
 .post-figure figcaption { color: var(--cn-purple-soft); font-size: 0.9rem; margin-top: 0.4rem; }
 .post-content { font-size: 1.05rem; }
