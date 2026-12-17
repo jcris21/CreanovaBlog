@@ -43,6 +43,8 @@ No todos los adolescentes están en el mismo punto. La madurez cognitiva, la aut
 
 ### De 10 a 12 años: descubrir un problema real
 
+![Una niña conecta un circuito con Arduino en una protoboard mientras programa en su portátil](proyecto-arduino.webp)
+
 A esta edad el objetivo es desarrollar la mirada de quién observa el mundo buscando qué podría mejorarse, no lanzar ningún negocio. El principal propósito es cultivar la curiosidad y la observación del entorno cotidiano.
 
 Proyectos viables en este tramo:
